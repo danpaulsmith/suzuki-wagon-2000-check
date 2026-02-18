@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suzuki Wagon Negotiator</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; padding: 15px; background: #f0f2f5; color: #333; }
+        .header { background: #1a237e; color: white; padding: 20px; border-radius: 12px; margin-bottom: 20px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .section { background: white; padding: 15px; border-radius: 10px; margin-bottom: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+        h2 { color: #1a237e; font-size: 1.2rem; border-bottom: 2px solid #eee; padding-bottom: 5px; margin-top: 0; }
+        .item { display: flex; align-items: flex-start; margin-bottom: 12px; padding: 8px; border-radius: 6px; transition: background 0.2s; }
+        .item:active { background: #f9f9f9; }
+        input[type="checkbox"] { width: 22px; height: 22px; margin-right: 12px; flex-shrink: 0; cursor: pointer; }
+        .desc { font-size: 0.95rem; flex-grow: 1; }
+        .deduction { color: #d32f2f; font-weight: bold; font-size: 0.85rem; display: block; }
+        .sticky-footer { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; padding: 15px; border-top: 3px solid #1a237e; box-shadow: 0 -5px 15px rgba(0,0,0,0.1); display: flex; justify-content: space-between; align-items: center; }
+        .price-box { font-size: 1.4rem; font-weight: bold; color: #2e7d32; }
+        .spacer { height: 80px; }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1 style="margin:0; font-size: 1.5rem;">Suzuki Wagon 2000</h1>
+    <p style="margin:5px 0 0; opacity: 0.9;">Inspection & Negotiation Tool</p>
+</div>
+
+<div class="section">
+    <h2>1. The "Deal Breakers"</h2>
+    <div class="item">
+        <input type="checkbox" class="fault" data-deduct="2800">
+        <div class="desc"><b>Milky Oil/Sludge:</b> (Check under oil cap). If it looks like mayo, head gasket is gone. <span class="deduction">WALK AWAY</span></div>
+    </div>
+    <div class="item">
+        <input type="checkbox" class="fault" data-deduct="500">
+        <div class="desc"><b>Severe Rust:</b> Bubbling on sills or structural pillars. <span class="deduction">-$500 (WOF Risk)</span></div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>2. Mechanical & Drive</h2>
+    <div class="item">
+        <input type="checkbox" class="fault" data-deduct="250">
+        <div class="desc"><b>CV Joints:</b> Clicking sound when turning full circle. <span class="deduction">-$250</span></div>
+    </div>
+    <div class="item">
+        <input type="checkbox" class="fault" data-deduct="200">
+        <div class="desc"><b>Tires:</b> Tread below 3mm or uneven wear. <span class="deduction">-$200 (Full Set)</span></div>
+    </div>
+    <div class="item">
+        <input type="checkbox" class="fault" data-deduct="150">
+        <div class="desc"><b>Brakes:</b> Shuddering or squealing when stopping. <span class="deduction">-$150</span></div>
+    </div>
+    <div class="item">
+        <input type="checkbox" class="fault" data-deduct="300">
+        <div class="desc"><b>Exhaust:</b> Blue smoke (oil) or loud blowing sound. <span class="deduction">-$300</span></div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>3. Body & Interior</h2>
+    <div class="item">
+        <input type="checkbox" class="fault" data-deduct="100">
+        <div class="desc"><b>Air Con:</b> Not blowing cold? Usually needs a regas. <span class="deduction">-$100</span></div>
+    </div>
+    <div class="item">
+        <input type="checkbox" class="fault" data-deduct="150">
+        <div class="desc"><b>Wellington Leaks:</b> Damp carpets/smell of mold. <span class="deduction">-$150</span></div>
+    </div>
+    <div class="item">
+        <input type="checkbox" class="fault" data-deduct="100">
+        <div class="desc"><b>Cosmetics:</b> Major dents or sun-faded paint. <span class="deduction">-$100</span></div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>4. Paperwork</h2>
+    <div class="item">
+        <input type="checkbox" class="fault" data-deduct="200">
+        <div class="desc"><b>WOF:</b> Expires in less than 3 months. <span class="deduction">-$200</span></div>
+    </div>
+</div>
+
+<div class="spacer"></div>
+
+<div class="sticky-footer">
+    <div style="font-size: 0.9rem; color: #666;">FAIR OFFER:</div>
+    <div class="price-box" id="totalPrice">$2,800</div>
+</div>
+
+<script>
+    const checkboxes = document.querySelectorAll('.fault');
+    const display = document.getElementById('totalPrice');
+    const startPrice = 2800;
+
+    checkboxes.forEach(cb => {
+        cb.addEventListener('change', () => {
+            let currentPrice = startPrice;
+            checkboxes.forEach(item => {
+                if (item.checked) {
+                    currentPrice -= parseInt(item.dataset.deduct);
+                }
+            });
+            if (currentPrice < 0) currentPrice = 0;
+            display.innerText = '$' + currentPrice.toLocaleString();
+            
+            // Highlight price if it drops significantly
+            display.style.color = (currentPrice < 2400) ? "#d32f2f" : "#2e7d32";
+        });
+    });
+</script>
+
+</body>
+</html>
