@@ -3,127 +3,215 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Suzuki Wagon Negotiator Pro</title>
+    <title>The Ultimate Suzuki Negotiator 2026</title>
     <style>
-        :root { --primary: #b71c1c; --secondary: #1a237e; --success: #2e7d32; }
-        body { font-family: -apple-system, system-ui, sans-serif; padding: 15px; background: #f0f2f5; color: #333; padding-bottom: 120px; }
-        .header { background: var(--primary); color: white; padding: 15px; border-radius: 12px; margin-bottom: 20px; text-align: center; }
-        .section { background: white; padding: 15px; border-radius: 10px; margin-bottom: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
-        h2 { color: var(--secondary); font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 5px; margin-top: 0; }
-        .row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; padding: 8px 0; border-bottom: 1px solid #fafafa; }
-        .label-group { flex-grow: 1; padding-right: 10px; }
+        :root { --primary: #c62828; --secondary: #1565c0; --bg: #f5f7f9; --text: #2c3e50; --success: #2e7d32; }
+        body { font-family: -apple-system, system-ui, sans-serif; padding: 10px; background: var(--bg); color: var(--text); padding-bottom: 120px; line-height: 1.4; }
+        .header { background: var(--primary); color: white; padding: 15px; border-radius: 12px; margin-bottom: 20px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .section { background: white; padding: 15px; border-radius: 10px; margin-bottom: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        h2 { color: var(--secondary); font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 5px; margin-top: 0; text-transform: uppercase; letter-spacing: 0.5px; }
+        .row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 1px solid #f0f0f0; }
+        .label-group { flex-grow: 1; padding-right: 15px; }
         .label-title { font-weight: bold; font-size: 0.95rem; display: block; }
-        .label-sub { font-size: 0.8rem; color: #666; }
-        .control-group { display: flex; align-items: center; gap: 10px; }
-        input[type="number"] { width: 50px; padding: 8px; border: 1px solid #ccc; border-radius: 4px; text-align: center; font-size: 1rem; }
-        .start-price-input { width: 100%; padding: 12px; font-size: 1.2rem; font-weight: bold; color: var(--primary); border: 2px solid var(--primary); border-radius: 8px; margin-bottom: 15px; text-align: center; }
-        .sticky-footer { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; padding: 20px; border-top: 5px solid var(--primary); display: flex; justify-content: space-between; align-items: center; box-shadow: 0 -5px 15px rgba(0,0,0,0.2); }
-        .price-box { font-size: 1.8rem; font-weight: bold; color: var(--success); }
-        .warning { color: #d32f2f; font-weight: bold; }
+        .label-sub { font-size: 0.8rem; color: #7f8c8d; }
+        .control-group { display: flex; align-items: center; gap: 8px; }
+        input[type="number"] { width: 45px; padding: 8px; border: 1px solid #bdc3c7; border-radius: 5px; text-align: center; font-size: 1rem; }
+        input[type="checkbox"] { width: 28px; height: 28px; accent-color: var(--primary); }
+        .start-price-box { background: white; padding: 15px; border-radius: 10px; margin-bottom: 15px; border: 2px solid var(--primary); text-align: center; }
+        .start-price-box label { display: block; font-weight: bold; margin-bottom: 5px; color: var(--primary); }
+        .start-price-input { width: 80%; font-size: 1.5rem; border: none; text-align: center; font-weight: bold; color: var(--text); outline: none; }
+        .sticky-footer { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; padding: 15px; border-top: 5px solid var(--primary); display: flex; justify-content: space-between; align-items: center; box-shadow: 0 -5px 20px rgba(0,0,0,0.15); z-index: 1000; }
+        .price-box { font-size: 1.8rem; font-weight: bold; color: var(--success); text-align: right; }
+        .warning-text { color: #d32f2f; font-weight: bold; font-size: 0.8rem; }
     </style>
 </head>
 <body>
 
 <div class="header">
-    <h1 style="margin:0; font-size: 1.2rem;">Suzuki Wagon 2000 Specialist</h1>
-    <p style="margin:5px 0 0; font-size: 0.8rem; opacity: 0.9;">Wellington 2026 Inspection Tool</p>
+    <h1 style="margin:0; font-size: 1.3rem;">Suzuki Wagon Specialist</h1>
+    <p style="margin:5px 0 0; font-size: 0.85rem; opacity: 0.9;">Exhaustive NZ Inspection Suite</p>
 </div>
 
-<div class="section">
-    <h2>Set Asking Price ($)</h2>
+<div class="start-price-box">
+    <label>SELLER'S ASKING PRICE ($)</label>
     <input type="number" id="startPrice" class="start-price-input" value="2800" oninput="calculate()">
 </div>
 
 <div class="section">
-    <h2>Multi-Point Failures</h2>
-    
+    <h2>1. Body & Structural (Wellington Check)</h2>
     <div class="row">
         <div class="label-group">
-            <span class="label-title">Broken Window Regulators</span>
-            <span class="label-sub">Stuck, grinding, or slow. (-$350 ea)</span>
+            <span class="label-title">Major Structural Rust</span>
+            <span class="label-sub">Chassis, pillars, or suspension mounts.</span>
         </div>
-        <div class="control-group">
-            <input type="number" class="multiplier" data-cost="350" value="0" min="0" max="4" oninput="calculate()">
-        </div>
+        <input type="checkbox" class="deduct" data-cost="2800" onchange="calculate()">
     </div>
-
     <div class="row">
         <div class="label-group">
-            <span class="label-title">Frayed Seatbelts</span>
-            <span class="label-sub">WOF Fail. (-$200 ea)</span>
+            <span class="label-title">Cosmetic Rust Spots</span>
+            <span class="label-sub">Sills, arches, door bottoms. (-$250 ea)</span>
         </div>
-        <div class="control-group">
-            <input type="number" class="multiplier" data-cost="200" value="0" min="0" max="5" oninput="calculate()">
-        </div>
+        <input type="number" class="multiplier" data-cost="250" value="0" min="0" oninput="calculate()">
     </div>
-
     <div class="row">
         <div class="label-group">
-            <span class="label-title">Worn Tires</span>
-            <span class="label-sub">Under 3mm or uneven. (-$150 ea)</span>
+            <span class="label-title">Boot Well Water/Rust</span>
+            <span class="label-sub">Lift spare tire. Damp = bad seals.</span>
         </div>
-        <div class="control-group">
-            <input type="number" class="multiplier" data-cost="150" value="0" min="0" max="4" oninput="calculate()">
+        <input type="checkbox" class="deduct" data-cost="300" onchange="calculate()">
+    </div>
+    <div class="row">
+        <div class="label-group">
+            <span class="label-title">Paint/Body Damage</span>
+            <span class="label-sub">Dents or clear coat peel. (-$150 ea)</span>
         </div>
+        <input type="number" class="multiplier" data-cost="150" value="0" min="0" oninput="calculate()">
     </div>
 </div>
 
 <div class="section">
-    <h2>Major Components</h2>
-    
+    <h2>2. Engine & Drivetrain</h2>
     <div class="row">
         <div class="label-group">
-            <span class="label-title">Central Locking Failure</span>
-            <span class="label-sub">Doors/Boot won't lock. (-$200)</span>
+            <span class="label-title warning-text">Milky Oil / Head Gasket</span>
+            <span class="label-sub">Check oil cap for "mayonnaise".</span>
         </div>
-        <input type="checkbox" class="deduct" data-cost="200" onchange="calculate()" style="width:25px; height:25px;">
+        <input type="checkbox" class="deduct" data-cost="3000" onchange="calculate()">
     </div>
-
     <div class="row">
         <div class="label-group">
-            <span class="label-title">CV Joint Clicking</span>
-            <span class="label-sub">Knocking on full turns. (-$300)</span>
+            <span class="label-title">Blue/White Smoke</span>
+            <span class="label-sub">Burning oil or coolant.</span>
         </div>
-        <input type="checkbox" class="deduct" data-cost="300" onchange="calculate()" style="width:25px; height:25px;">
+        <input type="checkbox" class="deduct" data-cost="600" onchange="calculate()">
     </div>
-
     <div class="row">
         <div class="label-group">
-            <span class="label-title warning">HEAD GASKET / OIL SLUDGE</span>
-            <span class="label-sub warning">Milky "mayo" under cap. (-$3000)</span>
+            <span class="label-title">Timing Belt / Water Pump</span>
+            <span class="label-sub">No proof of change in last 80k km.</span>
         </div>
-        <input type="checkbox" class="deduct" data-cost="3000" onchange="calculate()" style="width:25px; height:25px;">
+        <input type="checkbox" class="deduct" data-cost="550" onchange="calculate()">
+    </div>
+    <div class="row">
+        <div class="label-group">
+            <span class="label-title">CV Joints Clicking</span>
+            <span class="label-sub">Check full lock turns left & right.</span>
+        </div>
+        <input type="number" class="multiplier" data-cost="300" value="0" min="0" max="2" oninput="calculate()">
+    </div>
+</div>
+
+<div class="section">
+    <h2>3. Safety & WOF Items</h2>
+    <div class="row">
+        <div class="label-group">
+            <span class="label-title">Frayed Seatbelts</span>
+            <span class="label-sub">Mandatory WOF failure. (-$200 ea)</span>
+        </div>
+        <input type="number" class="multiplier" data-cost="200" value="0" min="0" max="5" oninput="calculate()">
+    </div>
+    <div class="row">
+        <div class="label-group">
+            <span class="label-title">Worn Tires</span>
+            <span class="label-sub">Below 3mm or side wear. (-$160 ea)</span>
+        </div>
+        <input type="number" class="multiplier" data-cost="160" value="0" min="0" max="4" oninput="calculate()">
+    </div>
+    <div class="row">
+        <div class="label-group">
+            <span class="label-title">Windscreen Chips/Cracks</span>
+            <span class="label-sub">In the driver's line of sight.</span>
+        </div>
+        <input type="checkbox" class="deduct" data-cost="400" onchange="calculate()">
+    </div>
+    <div class="row">
+        <div class="label-group">
+            <span class="label-title">Brake Shudder/Squeal</span>
+            <span class="label-sub">Rotors likely warped.</span>
+        </div>
+        <input type="checkbox" class="deduct" data-cost="300" onchange="calculate()">
+    </div>
+</div>
+
+<div class="section">
+    <h2>4. Electrical & Electronics</h2>
+    <div class="row">
+        <div class="label-group">
+            <span class="label-title">Windows Not Working</span>
+            <span class="label-sub">Test all 4 window switches. (-$250 ea)</span>
+        </div>
+        <input type="number" class="multiplier" data-cost="250" value="0" min="0" max="4" oninput="calculate()">
+    </div>
+    <div class="row">
+        <div class="label-group">
+            <span class="label-title">Central Locking Fault</span>
+            <span class="label-sub">Doors/Boot won't lock with key.</span>
+        </div>
+        <input type="checkbox" class="deduct" data-cost="200" onchange="calculate()">
+    </div>
+    <div class="row">
+        <div class="label-group">
+            <span class="label-title">Air Con / Heater Fault</span>
+            <span class="label-sub">No cold air or heater not blowing.</span>
+        </div>
+        <input type="checkbox" class="deduct" data-cost="250" onchange="calculate()">
+    </div>
+    <div class="row">
+        <div class="label-group">
+            <span class="label-title">Broken Lighting</span>
+            <span class="label-sub">Headlights, Indicators, Brake. (-$50 ea)</span>
+        </div>
+        <input type="number" class="multiplier" data-cost="50" value="0" min="0" max="10" oninput="calculate()">
+    </div>
+</div>
+
+<div class="section">
+    <h2>5. Documentation</h2>
+    <div class="row">
+        <div class="label-group">
+            <span class="label-title">WOF Expiring Soon</span>
+            <span class="label-sub">Less than 2 months remaining.</span>
+        </div>
+        <input type="checkbox" class="deduct" data-cost="250" onchange="calculate()">
+    </div>
+    <div class="row">
+        <div class="label-group">
+            <span class="label-title">No Service History</span>
+            <span class="label-sub">No stickers or receipts for oil.</span>
+        </div>
+        <input type="checkbox" class="deduct" data-cost="150" onchange="calculate()">
     </div>
 </div>
 
 <div class="sticky-footer">
-    <div style="font-size: 0.9rem; color: #666; font-weight: bold;">OFFER THIS:</div>
+    <div style="font-size: 0.85rem; color: #666; font-weight: bold;">ADJUSTED OFFER:</div>
     <div class="price-box" id="finalPrice">$2,800</div>
 </div>
 
 <script>
     function calculate() {
-        let total = parseInt(document.getElementById('startPrice').value) || 0;
-        
-        // Multipliers
+        let start = parseInt(document.getElementById('startPrice').value) || 0;
+        let deductions = 0;
+
         document.querySelectorAll('.multiplier').forEach(input => {
-            total -= (parseInt(input.value) * parseInt(input.dataset.cost));
+            deductions += (parseInt(input.value) * parseInt(input.dataset.cost));
         });
 
-        // Checkboxes
         document.querySelectorAll('.deduct').forEach(check => {
             if (check.checked) {
-                total -= parseInt(check.dataset.cost);
+                deductions += parseInt(check.dataset.cost);
             }
         });
 
+        let total = start - deductions;
         const display = document.getElementById('finalPrice');
-        if (total <= 500 && total > 0) {
-            display.innerText = "SCRAP ONLY";
-            display.style.color = "#d32f2f";
+
+        if (total <= 400 && total > 0) {
+            display.innerText = "SCRAP VALUE";
+            display.style.color = "#e67e22";
         } else if (total <= 0) {
             display.innerText = "WALK AWAY";
-            display.style.color = "#d32f2f";
+            display.style.color = "#c62828";
         } else {
             display.innerText = "$" + total.toLocaleString();
             display.style.color = "#2e7d32";
